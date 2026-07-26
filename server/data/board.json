@@ -1,0 +1,8 @@
+{
+  "columns": [
+    { "id": "col-todo", "name": "À faire", "position": 0 },
+    { "id": "col-doing", "name": "En cours", "position": 1 },
+    { "id": "col-done", "name": "Terminé", "position": 2 }
+  ],
+  "cards": []
+}
